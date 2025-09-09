@@ -18,7 +18,7 @@ export default function ResetPassword() {
 async function handleforget(values:resetPasswordSchemaType){
 
 
-    // let res =await signIn("credentials ",{
+    // const res =await signIn("credentials ",{
     //       email:values.email,
     //       password:values.newPassword,
     //       redirect:false,
@@ -32,7 +32,7 @@ async function handleforget(values:resetPasswordSchemaType){
     //       toast.error(res?.error,{position:"top-center",duration:3000})
     //     }
     try{
-      let res= await resetPassword (values.email,values.newPassword)
+      const res= await resetPassword (values.email,values.newPassword)
 
      if(res){
       toast.success("success",{position:'top-center',duration:4000});
@@ -50,7 +50,7 @@ async function handleforget(values:resetPasswordSchemaType){
      
 
 }
-let form=useForm<resetPasswordSchemaType>({
+const form=useForm<resetPasswordSchemaType>({
     defaultValues:{
       email:"",
       newPassword:""

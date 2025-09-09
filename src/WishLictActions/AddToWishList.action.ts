@@ -3,12 +3,12 @@
 import getMyToken from "@/utilites/getMyToken";
 
 export default async function addToWishList(id:string) {
-    let token = await getMyToken();
+    const token = await getMyToken();
     if(!token){
        throw new Error("please login to be able to see wishList ")
     }
     
-    let res =await fetch(`https://ecommerce.routemisr.com/api/v1/wishlist`,{
+    const res =await fetch(`https://ecommerce.routemisr.com/api/v1/wishlist`,{
         method:"POST",
         headers:{
             token,
@@ -17,6 +17,6 @@ export default async function addToWishList(id:string) {
         body:JSON.stringify({productId :id})
         
     })
-    let payload =await res.json();
+    const payload =await res.json();
     return payload
 }

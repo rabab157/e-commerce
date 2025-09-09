@@ -5,18 +5,18 @@ import { jwtDecode } from "jwt-decode";
 
 export default async function UserOrders() {
 try{
-    let token=await getMyToken();
+    const token=await getMyToken();
 if (!token){
     throw new Error("Token not found");
 }
  const decodedToken:{id:string} = jwtDecode(token)
- let {id}=decodedToken
+ const {id}=decodedToken
 
-let res =fetch(`https://ecommerce.routemisr.com/api/v1/orders/user/${id}`,{
+const res =fetch(`https://ecommerce.routemisr.com/api/v1/orders/user/${id}`,{
     method:"GET",
 
 });
-let payload = (await res).json(); 
+const payload = (await res).json(); 
 
 return payload
 }

@@ -3,11 +3,11 @@
 import getMyToken from "@/utilites/getMyToken";
 
 export default async function ClearCart(){
-let token = await getMyToken();
+const token = await getMyToken();
     if(!token){
        throw new Error("please login to be able to see cart ")
     }
-    let res =await fetch(`https://ecommerce.routemisr.com/api/v1/cart`,{
+    const res =await fetch(`https://ecommerce.routemisr.com/api/v1/cart`,{
         method:"DELETE",
         headers:{
             token,
@@ -16,6 +16,6 @@ let token = await getMyToken();
         
         
     })
-    let payload =await res.json();
+    const payload =await res.json();
     return payload
 }

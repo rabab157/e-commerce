@@ -15,7 +15,7 @@ export default function VerifyCode() {
       const router=useRouter()
 async function handleforget(values:verifyCodeSchemaType){
     try{
-      let res= await verifyCode (values.resetCode)
+      const res= await verifyCode (values.resetCode)
 
      if(res.status==="Success"){
       toast.success(res.status,{position:'top-center',duration:4000});
@@ -33,7 +33,7 @@ async function handleforget(values:verifyCodeSchemaType){
      
 
 }
-let form=useForm<verifyCodeSchemaType>({
+const form=useForm<verifyCodeSchemaType>({
     defaultValues:{
       resetCode:"",
     },

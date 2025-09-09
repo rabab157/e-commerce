@@ -32,7 +32,7 @@ const context = useContext(CartContext);
 async function getusercart(){
 
 try{
-    let res =await getLoggedUserCart()
+    const res =await getLoggedUserCart()
    if (res.status==="success"){
     // set state
     
@@ -94,7 +94,7 @@ async function updateProduct(id:string ,count:string,sign:string){
 setupdateDisable(true)
 setupdateLoading(true)
 setremoveDisable(true)
-    let res =await UpdateCartQuantity(id,count)
+    const res =await UpdateCartQuantity(id,count)
    if (res.status==="success"){
     toast.success("Quantity updated succefully",{
        position:"top-center",duration:2000
@@ -127,7 +127,7 @@ setremoveDisable(true)
 } 
 
 async function clear(){
-  let res=await ClearCart()
+  const res=await ClearCart()
   if(res.message==="success"){
   setProducts([]);
   setnumberOfCartItem(0)

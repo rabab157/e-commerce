@@ -16,7 +16,7 @@ pages :{
       password:{},
       },
       authorize:async(credentials)=>{
-        let res =await fetch(`${process.env.API}/auth/signin`,{
+        const res =await fetch(`${process.env.API}/auth/signin`,{
             method:"POST",
             body:JSON.stringify({
                 email:credentials?.email,
@@ -24,7 +24,7 @@ pages :{
             }),
             headers:{"Content-Type" : "application/json"},
         });
-            let payload =await res.json()
+            const payload =await res.json()
             
             
             if(payload.message==='success'){

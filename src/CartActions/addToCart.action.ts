@@ -4,11 +4,11 @@ import getMyToken from "@/utilites/getMyToken";
 
 export default async function AddToCart(id:string) {
 try{
-    let token=await getMyToken();
+    const token=await getMyToken();
 if (!token){
     throw new Error("Token not found");
 }
-let res =fetch(`https://ecommerce.routemisr.com/api/v1/cart`,{
+const res =fetch(`https://ecommerce.routemisr.com/api/v1/cart`,{
     method:"POST",
     headers:{
             token,
@@ -17,7 +17,7 @@ let res =fetch(`https://ecommerce.routemisr.com/api/v1/cart`,{
     body:JSON.stringify({productId :id})
     
 });
-let payload = (await res).json();  
+const payload = (await res).json();  
 return payload
 }
 catch(err){

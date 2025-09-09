@@ -16,9 +16,9 @@ import Link from 'next/link'
 export default function Login() {
   
 
-  let router=useRouter()
+  const router=useRouter()
 
-  let form=useForm<loginSchemaType>({
+  const form=useForm<loginSchemaType>({
     defaultValues:{
       email:"",
       password:""
@@ -28,7 +28,7 @@ export default function Login() {
 
   async function  handelLogin(values:loginSchemaType){
 
-   let res =await signIn("credentials",{
+   const res =await signIn("credentials",{
       email:values.email,
       password:values.password,
       redirect:false,
@@ -43,7 +43,7 @@ router.push("/login")
       toast.error(res?.error,{position:"top-center",duration:3000})
     }
   //  try{
-  //    let res= await axios.post(`https://ecommerce.routemisr.com/api/v1/auth/signin`,values)
+  //    const res= await axios.post(`https://ecommerce.routemisr.com/api/v1/auth/signin`,values)
   //   if(res.data.message==="success"){
   //     toast.success('You loged in successfully',{position:'top-center',duration:4000});
   //     router.push('/')

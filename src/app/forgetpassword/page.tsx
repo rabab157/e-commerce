@@ -14,7 +14,7 @@ export default function ForgetPassword() {
   const router=useRouter()
 async function handleforget(values:forgetPasswordSchemaType){
     try{
-      let res= await forgetPssword(values.email)
+      const res= await forgetPssword(values.email)
      if(res.statusMsg==="success"){
       toast.success(res.message,{position:'top-center',duration:4000});
      router.push("/verifycode")
@@ -31,7 +31,7 @@ async function handleforget(values:forgetPasswordSchemaType){
      
 
 }
-let form=useForm<forgetPasswordSchemaType>({
+const form=useForm<forgetPasswordSchemaType>({
     defaultValues:{
       email:"",
     },

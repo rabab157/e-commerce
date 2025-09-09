@@ -12,9 +12,9 @@ import { toast } from "sonner"
 
 
 export default function ChangedPassword() {
-  let router=useRouter()
+  const router=useRouter()
 
-  let form=useForm<changePasswordSchemaType>({
+  const form=useForm<changePasswordSchemaType>({
     defaultValues:{
       
       currentPassword:"",
@@ -27,7 +27,7 @@ export default function ChangedPassword() {
   async function  handelpassword(values:changePasswordSchemaType){
 try{
 
-    let res= await changeMyPassword(values.currentPassword,values.password,values.rePassword)
+    const res= await changeMyPassword(values.currentPassword,values.password,values.rePassword)
    if(res?.statusMsg==="success"){
      toast.success('Password Changed successfully',{position:'top-center',duration:2000});
      router.push("/")

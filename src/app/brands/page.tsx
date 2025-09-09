@@ -6,7 +6,7 @@ import Link from 'next/link'
 import React from 'react'
 
 export default async function Brands() {
-  let res=await getAllBrands()
+  const res=await getAllBrands()
   
    return <>
 <h1 className='text-center text-emerald-600 font-bold text-5xl my-6'>All Brands</h1>

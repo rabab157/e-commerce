@@ -9,7 +9,7 @@ import { Category } from './../../types/product.type';
 
 export default async function Categories() {
 
-  let data = await getAllCategories()
+  const data = await getAllCategories()
   
   return <>
 <h1 className='text-center text-emerald-600 font-bold text-5xl my-6'>All Categories</h1>

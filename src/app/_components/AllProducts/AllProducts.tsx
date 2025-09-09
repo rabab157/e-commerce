@@ -4,7 +4,7 @@ import SingleProduct from '../SingleProduct/SingleProduct'
 import { ProductType } from '@/types/product.type'
 
 export default async function AllProducts() {
-    let data=await getProducts()
+    const data=await getProducts()
   return (
    <>
   <div className="container w-[80%] mx-auto my-6">

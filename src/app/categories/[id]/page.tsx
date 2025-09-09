@@ -6,8 +6,8 @@ import { subcategory } from '@/types/subcategory.type';
 import getSubOfCategory from '@/api/getSubOfCategory.api';
 
 export default async function CategoryDetails({params}:{params:Promise<{id:string}>}) {
-    let {id}=await params;
-    let res =await getSubOfCategory(id)
+    const {id}=await params;
+    const res =await getSubOfCategory(id)
     
 
 

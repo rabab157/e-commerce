@@ -13,7 +13,7 @@ export default async function Order(details: string, phone: string, city: string
 
    const data=await getLoggedUserCart();
    if(data.status==="success"){
-    let {cartId} =data
+    const {cartId} =data
     const res = await fetch(`https://ecommerce.routemisr.com/api/v1/orders/checkout-session/${cartId}?url=http://localhost:3000`, {
         method: "POST",
         headers: {

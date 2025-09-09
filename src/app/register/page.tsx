@@ -12,9 +12,9 @@ import { toast } from "sonner"
 
 
 export default function Register() {
-  let router=useRouter()
+  const router=useRouter()
 
-  let form=useForm<registerSchemaType>({
+  const form=useForm<registerSchemaType>({
     defaultValues:{
       name:"",
       email:"",
@@ -27,7 +27,7 @@ export default function Register() {
 
   async function  handelRegister(values:registerSchemaType){
    try{
-     let res= await axios.post(`https://ecommerce.routemisr.com/api/v1/auth/signup`,values)
+     const res= await axios.post(`https://ecommerce.routemisr.com/api/v1/auth/signup`,values)
     if(res.data.message==="success"){
 
       toast.success('You registered successfully',{position:'top-center',duration:4000});
