@@ -1,38 +1,100 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 E-commerce
 
-## Getting Started
+## 📖 Description
+*E-commerce* is a full-featured online store built with *Next.js* and *TypeScript, styled using **Tailwind CSS* with modern UI libraries.  
+Users can browse products, view product details, add items to the cart, manage their wishlist, place orders, and view all orders.  
+The project also includes authentication, notifications, and animations.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
+- 🏬 Browse products with responsive grid layout  
+- 🖼 Product carousel using *Embla Carousel* and *Swiper*  
+- 🛒 Add, remove, and update products in the cart  
+- ❤ Add products to Wishlist  
+- 📝 Place orders and view all orders  
+- 👤 User authentication with *NextAuth*  
+- 🔐 JWT-based session management with *jwt-decode*  
+- 📝 Forms with *React Hook Form* + *Zod* validation  
+- 🔔 Notifications using *Sonner*  
+- ⚡ Modern UI with *Tailwind CSS, **Radix UI components, **FontAwesome, and **Lucide Icons*  
+- ✨ Animations with *tw-animate-css*  
+- 🔧 Utility helpers: *clsx, **class-variance-authority, **tailwind-merge*
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Technologies Used
+| Category | Tools & Libraries |
+|-----------|------------------|
+| *Framework* | Next.js + TypeScript |
+| *Styling* | Tailwind CSS, tw-animate-css, tailwind-merge |
+| *UI Components* | Radix UI, Lucide Icons, FontAwesome |
+| *Carousels / Sliders* | Embla Carousel, Swiper |
+| *Forms & Validation* | React Hook Form, Zod, @hookform/resolvers |
+| *Authentication* | NextAuth, jwt-decode |
+| *HTTP Requests* | Axios |
+| *Notifications* | Sonner |
+| *Utilities* | clsx, class-variance-authority |
+| *Development Tools* | ESLint, TypeScript, npm |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ▶ How to Run the Project
+1. Clone the repository:
+   bash
+   git clone https://github.com/rabab157/e-commerce.git
+   
+2. Navigate to the project folder:
+   bash
+   cd e-commerce
+   
+3. Install dependencies:
+   bash
+   npm install
+   
+4. Run the project in development mode:
+   bash
+   npm run dev
+   
+5. Open your browser and visit:
+   
+   http://localhost:3000
+   
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📂 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+src/
+ ┣ components/       # all UI components like ProductCard, Navbar, Footer, Wishlist, Orders
+ ┣ hooks/            # custom React hooks
+ ┣ context/          # React contexts
+ ┣ utils/            # utility functions
+ ┣ styles/           # Tailwind or CSS files
+ ┗ App.tsx           # main entry point
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-"# test" 
-"# test" 
+## 👩‍💻 Author
+*Rabab Ahmed*  
+Personal project built to practice full-stack front-end development using *Next.js, **TypeScript*, and modern web tools.  
+💼 GitHub: [github.com/rabab157](https://github.com/rabab157)
+
+---
+
+## 📖 وصف المشروع (Arabic)
+*E-commerce* هو متجر إلكتروني شامل مبني بـ *Next.js* و *TypeScript* و *Tailwind CSS*.  
+يمكن للمستخدمين تصفح المنتجات، عرض تفاصيل المنتجات، إضافة منتجات إلى السلة، إدارة قائمة الرغبات (*Wishlist)، عمل الطلبات (Orders*) ومتابعة كل الطلبات.  
+يشمل المشروع أيضًا تسجيل دخول/تسجيل مستخدم، إشعارات، وتأثيرات ورسوم متحركة.
+
+### 🚀 المميزات
+- عرض المنتجات بطريقة شبكة متجاوبة  
+- سلايدر للمنتجات باستخدام *Embla Carousel* و *Swiper*  
+- إضافة، حذف، وتحديث المنتجات في السلة  
+- إضافة المنتجات إلى *Wishlist*  
+- عمل الطلبات ومتابعة كل الطلبات (*Orders / All Orders*)  
+- تسجيل الدخول والمصادقة باستخدام *NextAuth*  
+- التحقق من النماذج باستخدام *React Hook Form + Zod*  
+- إشعارات باستخدام *Sonner*  
+- تصميم حديث وجذاب باستخدام *Tailwind CSS* و *Radix UI* و *FontAwesome* و *Lucide Icons*
